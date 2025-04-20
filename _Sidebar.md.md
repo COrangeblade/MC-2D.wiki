@@ -1,5 +1,5 @@
 # 索引
-1. [Home](https://github.com/COrangeblade/MC-2D/blob/main/README.md)
+1. [Home](https://github.com/COrangeblade/MC-2D/wiki#mc-2d)
 2. [函数说明]()
 3. [用法]()
 4. [BUG]()

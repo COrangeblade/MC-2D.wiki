@@ -1,6 +1,5 @@
 Welcome to the MC-2D wiki!
 
-# MC-2D  
 [Join Us](https://www.luogu.com.cn/team/98501) 
 
 We are a team from Luogu, dedicated to using pure C++ code to create a Minecraft-like game -- MC 2D.  
@@ -11,3 +10,4 @@ The game is completely free and open source.
 
 
 前期开发：mu-yun-shab
+
